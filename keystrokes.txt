@@ -1,0 +1,1 @@
+hello welcome[Key.cmd][Key.print_screen][Key.cmd][Key.cmd][Key.print_screen]
